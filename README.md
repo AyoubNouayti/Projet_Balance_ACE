@@ -8,6 +8,7 @@
 ![ENIB](https://img.shields.io/badge/ENIB-ACE_S7-E67E22?style=for-the-badge)
 
 *Mesure d'effort par jauges de déformation et commande d'un servomoteur*
+Projet de balance électronique permettant de mesurer une masse, d'afficher les informations sur une interface homme-machine et de commander un système haptique à partir d'une carte STM32 NUCLEO-F411RE.
 
 </div>
 
@@ -22,11 +23,8 @@
 https://github.com/user-attachments/assets/516f2f68-73fc-481d-b732-5e2897bfc7f6
 
 
-Projet de balance électronique permettant de mesurer une masse, d'afficher les informations sur une interface homme-machine et de commander un système haptique à partir d'une carte STM32 NUCLEO-F411RE.
 
-## Demonstration
 
-Une demonstration complete du fonctionnement est disponible dans .
 
 ## Conception CAO
 
