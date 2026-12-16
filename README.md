@@ -1,3 +1,36 @@
+<div align="center">
+
+# ⚖️ Balance à jauges et commande haptique
+
+![STM32](https://img.shields.io/badge/STM32-F411RE-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+![Python](https://img.shields.io/badge/Python-IHM-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![KiCad](https://img.shields.io/badge/KiCad-PCB-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
+![ENIB](https://img.shields.io/badge/ENIB-ACE_S7-E67E22?style=for-the-badge)
+
+*Mesure d'effort par jauges de déformation et commande d'un servomoteur*
+
+</div>
+
+---
+
+## 🎬 Démonstration
+
+> [!TIP]
+> Regardez la vidéo ci-dessous pour voir le système en action.
+
+<!-- Glisse demo.m
+
+https://github.com/user-attachments/assets/7bd3b77a-2399-4c98-9dba-03494cb846fe
+
+
+
+https://github.com/user-attachments/assets/516f2f68-73fc-481d-b732-5e2897bfc7f6
+
+
+
+
+
+p4 sur la ligne vide ci-dessous -->
 # Projet Balance Haptique ACE
 
 Projet de balance électronique permettant de mesurer une masse, d'afficher les informations sur une interface homme-machine et de commander un système haptique à partir d'une carte STM32 NUCLEO-F411RE.
