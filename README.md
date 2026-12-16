@@ -6,7 +6,7 @@ Projet de balance électronique permettant de mesurer une masse, d'afficher les 
 
 Une demonstration complete du fonctionnement est disponible dans [demo.mp4](./demo.mp4).
 
-[![Voir la demonstration](./CAO_simulation.png)](./demo.mp4)
+![Voir la demonstration](./demo.mp4).
 
 ## Conception CAO
 
