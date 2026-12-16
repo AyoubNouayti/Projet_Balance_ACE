@@ -17,7 +17,7 @@
 
 > [!TIP]
 > Regardez la vidéo ci-dessous pour voir le système en action.
-https://github.com/user-attachments/assets/7bd3b77a-2399-4c98-9dba-03494cb846fe
+
 
 https://github.com/user-attachments/assets/516f2f68-73fc-481d-b732-5e2897bfc7f6
 
